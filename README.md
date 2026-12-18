@@ -1,5 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/18b0762c-5ebc-466f-9936-9562f86c1a5d" /># Blinkit Grocery Store Data Cleaning Project
-
 ## Overview
 This project cleans the public **Blinkit Grocery Dataset** using Python (`pandas`) inside a Jupyter Notebook.
 
